@@ -1,148 +1,198 @@
 {
   "product": "Inglish+",
-  "notes": "Inglish+ 0.2.0 · 2026-10-13",
-  "pub_date": "2026-10-13T21:10:13.702Z",
+  "notes": "Inglish+ 0.3.0 · 2026-12-30",
+  "pub_date": "2026-12-30T22:39:55.108Z",
   "downloadsPage": "https://inglishproject.org/risowrsiz#inglish-plus",
   "platforms": {
     "darwin-aarch64": {
-      "version": "0.2.0",
-      "url": "",
-      "signature": "",
-      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg",
-      "pub_date": "2026-10-13T21:10:13.702Z",
-      "notes": "Inglish+ 0.2.0 · 2026-10-13",
+      "version": "0.3.0",
+      "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUlnNXlCd1piU2RaTWF4M3N0NjRvZm9qUDlMd0hWZnA3WkFBMlV3Mm1vZjVETThqck1wUHVYM1BFRktHeGJ4ZDhPL204MEZidVhhbDJ0YkFOMUV1OGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcxCWZpbGU6SW5nbGlzaCsuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCmF6NmlQUDlLM2FZeVJBN3VXOUFjVnllWXk1eCtDMmxzcUo3Y2pnVDUvUW9zaTlUR1l5bmJ3VUF2eXRGQ25BT3lkNkwrcjl3Y2NVZWVHOGJ5ZGVmdkNRPT0K",
+      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.dmg",
+      "pub_date": "2026-12-30T22:39:55.108Z",
+      "notes": "Inglish+ 0.3.0 · 2026-12-30",
       "installers": [
         {
           "architecture": "universal",
-          "bytes": 682196677,
+          "bytes": 359954113,
           "format": "dmg",
-          "sha256": "57f36206f72a12104c1324614831062958d362f6b37761763178145e4707891a",
+          "sha256": "fd707ad8b8dad7b202b3f51009cff2be5b5ca3cb61228ed714be527583e25b9b",
           "signing": "Developer ID signed; Apple notarized and stapled (app and DMG)",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg"
+          "sourceCommit": "d8529fc82492b43d4c355b3516e831f3dfdcef31",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.dmg"
         }
-      ]
+      ],
+      "updates": {
+        "app": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUlnNXlCd1piU2RaTWF4M3N0NjRvZm9qUDlMd0hWZnA3WkFBMlV3Mm1vZjVETThqck1wUHVYM1BFRktHeGJ4ZDhPL204MEZidVhhbDJ0YkFOMUV1OGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcxCWZpbGU6SW5nbGlzaCsuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCmF6NmlQUDlLM2FZeVJBN3VXOUFjVnllWXk1eCtDMmxzcUo3Y2pnVDUvUW9zaTlUR1l5bmJ3VUF2eXRGQ25BT3lkNkwrcjl3Y2NVZWVHOGJ5ZGVmdkNRPT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.app.tar.gz"
+        }
+      }
     },
     "darwin-x86_64": {
-      "version": "0.2.0",
-      "url": "",
-      "signature": "",
-      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg",
+      "version": "0.3.0",
+      "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUlnNXlCd1piU2RaTWF4M3N0NjRvZm9qUDlMd0hWZnA3WkFBMlV3Mm1vZjVETThqck1wUHVYM1BFRktHeGJ4ZDhPL204MEZidVhhbDJ0YkFOMUV1OGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcxCWZpbGU6SW5nbGlzaCsuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCmF6NmlQUDlLM2FZeVJBN3VXOUFjVnllWXk1eCtDMmxzcUo3Y2pnVDUvUW9zaTlUR1l5bmJ3VUF2eXRGQ25BT3lkNkwrcjl3Y2NVZWVHOGJ5ZGVmdkNRPT0K",
+      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.dmg",
       "installers": [
         {
           "architecture": "universal",
-          "bytes": 682196677,
+          "bytes": 359954113,
           "format": "dmg",
-          "sha256": "57f36206f72a12104c1324614831062958d362f6b37761763178145e4707891a",
+          "sha256": "fd707ad8b8dad7b202b3f51009cff2be5b5ca3cb61228ed714be527583e25b9b",
           "signing": "Developer ID signed; Apple notarized and stapled (app and DMG)",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg"
+          "sourceCommit": "d8529fc82492b43d4c355b3516e831f3dfdcef31",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.dmg"
         }
       ],
-      "notes": "Inglish+ 0.2.0 · 2026-10-13",
-      "pub_date": "2026-10-13T21:10:13.702Z"
+      "notes": "Inglish+ 0.3.0 · 2026-12-30",
+      "pub_date": "2026-12-30T22:39:55.108Z",
+      "updates": {
+        "app": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUlnNXlCd1piU2RaTWF4M3N0NjRvZm9qUDlMd0hWZnA3WkFBMlV3Mm1vZjVETThqck1wUHVYM1BFRktHeGJ4ZDhPL204MEZidVhhbDJ0YkFOMUV1OGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcxCWZpbGU6SW5nbGlzaCsuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCmF6NmlQUDlLM2FZeVJBN3VXOUFjVnllWXk1eCtDMmxzcUo3Y2pnVDUvUW9zaTlUR1l5bmJ3VUF2eXRGQ25BT3lkNkwrcjl3Y2NVZWVHOGJ5ZGVmdkNRPT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_universal.app.tar.gz"
+        }
+      }
     },
     "windows-x86_64": {
-      "version": "0.2.0",
-      "url": "",
-      "signature": "",
-      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.exe",
+      "version": "0.3.0",
+      "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUc1NWE5MVZRUnRLUlA4Skh4RDhtSkJQM0xCbkcrYjA5L2lLZ0VKc09GV01YNGpJb2ZUb2VkdjdzNllabkI0YksrSXVNNlM4ODFRV1NFb0ZqYXdqM1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzc0CWZpbGU6SW5nbGlzaCtfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCjFNdjN5UEJoM3RvVUVwdkNhUjczSjU5UEJaMmIyclNYNy9CdC8rL2dyUXB4WmhTWUdUV05uN0tDRCtFSThUb2RwNW1pUDF5by9JS3dZSERySDRDZEJ3PT0K",
+      "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.exe",
       "installers": [
         {
-          "bytes": 337729048,
+          "bytes": 337455576,
           "format": "exe",
-          "sha256": "c78068c62dafc8bacff845c35093966f6998de61f4c210b0e1dbb7f2f3e7144b",
-          "signing": "Authenticode unsigned; no updater signature",
-          "sourceCommit": "5225698b9f3ac9f2eefce5e5dff75153a327852b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.exe"
+          "sha256": "83feea407167decdd484ece712415491dfbc15ac455239053c2f6fbee0dde53d",
+          "signing": "Updater signed; no Authenticode signature",
+          "sourceCommit": "964f5df453729f6dab8b17b47e8e00b7aecdf388",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.exe"
         },
         {
-          "bytes": 340771036,
+          "bytes": 343520082,
           "format": "msi",
-          "sha256": "8d37d76a48690fdac80c99fedc5d28a68f0040df3c22d34c9e5a317e50d7de50",
-          "signing": "Authenticode unsigned; no updater signature",
-          "sourceCommit": "5225698b9f3ac9f2eefce5e5dff75153a327852b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.msi"
+          "sha256": "e5acdcc1607e1e611a38efc3d7b22326285ecaf7200edc4ef089a81102c8b036",
+          "signing": "Updater signed; no Authenticode signature",
+          "sourceCommit": "964f5df453729f6dab8b17b47e8e00b7aecdf388",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.msi"
         }
       ],
-      "pub_date": "2026-10-10T19:50:30.586Z",
-      "notes": "Inglish+ 0.2.0 · 2026-10-10"
+      "pub_date": "2026-12-30T22:39:55.108Z",
+      "notes": "Inglish+ 0.3.0 · 2026-12-30",
+      "updates": {
+        "nsis": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUc1NWE5MVZRUnRLUlA4Skh4RDhtSkJQM0xCbkcrYjA5L2lLZ0VKc09GV01YNGpJb2ZUb2VkdjdzNllabkI0YksrSXVNNlM4ODFRV1NFb0ZqYXdqM1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzc0CWZpbGU6SW5nbGlzaCtfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCjFNdjN5UEJoM3RvVUVwdkNhUjczSjU5UEJaMmIyclNYNy9CdC8rL2dyUXB4WmhTWUdUV05uN0tDRCtFSThUb2RwNW1pUDF5by9JS3dZSERySDRDZEJ3PT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.exe"
+        },
+        "msi": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUpGRnJDQ2tTc2Rmd3FTNHBzYW1tQmNlS05NZ1F0RnRoUG1xT2w4THZTc3RCaW96MUIwMEF1TitRWDdIUmc2YzhrZzRpVzE4bFFmV1QrQWdLZDBDWUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzc0CWZpbGU6SW5nbGlzaCtfMC4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4wCkJ5YWg0ZDlQUzN3NXI2ZjU3MCtSbitwOW9YZGw1SWpWZVJ2UC9RbmdMUEpTZDI3M3h6U3ViMmpVWDFMeGwzcXdmUzgxdlVITDhaaXY5QW1WQWpLRUNRPT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x64.msi"
+        }
+      }
     },
     "linux-x86_64": {
-      "version": "0.2.0",
+      "version": "0.3.0",
       "url": "",
       "signature": "",
       "installerUrl": "/risowrsiz?target=linux-x86_64#inglish-plus",
       "installers": [
         {
-          "bytes": 343035364,
+          "bytes": 344540256,
           "format": "deb",
-          "sha256": "c4cf791bb479e8e4687513fe8c4d309892bce1cb5ba66317f5a595f21e42bd20",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_amd64.deb"
+          "sha256": "240223d0bcf41b27f656d66584517773ae75d1c4bb396e130fdcac5e3b7ed3b2",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_amd64.deb"
         },
         {
-          "bytes": 442489341,
+          "bytes": 449885333,
           "format": "rpm",
-          "sha256": "d4f5c2cee96e6f10ae10cfba87024a73a043d3eb06d2b45ab2c138bbbbddc158",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.rpm"
+          "sha256": "38ede8356fb4bf252e36b167516076aa4097fc6fc54e335b9889e4d758b4e892",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x86_64.rpm"
         },
         {
-          "bytes": 429767160,
+          "bytes": 420997624,
           "format": "AppImage",
-          "sha256": "1ac4ebc6b7ee534fc29758459266c621cda05a3d58c60d07b3d915f889c9618c",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.AppImage"
+          "sha256": "325af8c963cea9a53a4403f3f229c25e2ad08a7d083b34573c608c952a117edc",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x86_64.AppImage"
         },
         {
-          "bytes": 344269910,
+          "bytes": 344834530,
           "format": "pkg.tar.zst",
-          "sha256": "7caeabdbe18d0fee171d300d6e10810c3f0963bbb9c01eb4f6e485d0dbd243af",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "9f42e579c4b3219f4a075970f68e239c62453e74",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.pkg.tar.zst"
+          "sha256": "e55faa7c3d5abf078a4b76ba671cb4e3e6296b899bd25eb9652caa47b903b77f",
+          "signing": "Unsigned; manual updates",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x86_64.pkg.tar.zst"
         }
       ],
-      "notes": "Inglish+ 0.2.0 · 2026-10-13",
-      "pub_date": "2026-10-13T21:10:13.702Z"
+      "notes": "Inglish+ 0.3.0 · 2026-12-30",
+      "pub_date": "2026-12-30T22:39:55.108Z",
+      "updates": {
+        "deb": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUJBZFFJUlJ4WXgrL0J5QlNlei81ZXg5M0NianA3MTJyVE50b2xEMlYycEJkZlIvMTZiczkwOEhaeWJOZlI2eTVKcXVDOTlCM2pRcks1bXFIWFhBWHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzczCWZpbGU6SW5nbGlzaCtfMC4zLjBfYW1kNjQuZGViCXZlcnNpb246MC4zLjAKendqamFTQXhPNjFrQy93dEN2cUl2MG9USUw3emxQT2pKZW56Q1JSZHl2TTZOdlVycmVxaXZOQlhoTGR6UGo1cDB2eU5NSWpUWjE2WXErZ3cybDlaQkE9PQo=",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_amd64.deb"
+        },
+        "rpm": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUoyN0xjSU14RzRpN3NYL2hGWlRvamJheHV6RFBKWkdzeUNzblNJK0l1S2FnOWtSeXdaYVJQcE5tSGZ0dGZtNFlnd2g0cWZ5dUhpWnpBL01VOFlWQ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzczCWZpbGU6SW5nbGlzaCstMC4zLjAtMS54ODZfNjQucnBtCXZlcnNpb246MC4zLjAKZ0Yxa1N3THdrS3l3blpyUzdPTU81dnE1dUFCU212ZVQyNVE5TEVwTlBDZjlWZDVqNW1Oa2x3amw2eUtJUVJIRG9yS1hVWjdwd05RZWdqcHJHS2NtQmc9PQo=",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x86_64.rpm"
+        },
+        "appimage": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTURjTENkNk9iTC9reHc0WWUzS1NTSi9wcEhxeTFRTnhOUUF2UUFTY0puVGhQcWZIdmpxbncvQm44UHJQUjRZL2V6WmdXWXpEdDJjaGh6bVVMQjVWaVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzczCWZpbGU6SW5nbGlzaCtfMC4zLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMApaaWh2ZU04NTkvTUVzNFZsT0p4R0NyUFRCcHArVEJ3bUM5eERDMHlyU1UrZzNCTStoY3hnYlQwekFTYmZVVHVwK01tR3pDWGVNNFRLOTNmekRHeGNBdz09Cg==",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_x86_64.AppImage"
+        }
+      }
     },
     "linux-aarch64": {
-      "version": "0.2.0",
+      "version": "0.3.0",
       "url": "",
       "signature": "",
       "installerUrl": "/risowrsiz?target=linux-aarch64#inglish-plus",
-      "pub_date": "2026-10-13T21:10:13.702Z",
-      "notes": "Inglish+ 0.2.0 · 2026-10-13",
+      "pub_date": "2026-12-30T22:39:55.108Z",
+      "notes": "Inglish+ 0.3.0 · 2026-12-30",
       "installers": [
         {
-          "bytes": 343843362,
+          "bytes": 344529778,
           "format": "deb",
-          "sha256": "d35c2ce6b89afc35a7bb6c103e0775664156816f7c9338fdd95b3a6172ee0b98",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_arm64.deb"
+          "sha256": "65ae77f9fb08e4017966b98765e85b17dadeeb5914b0cac7968be8545852035b",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_arm64.deb"
         },
         {
-          "bytes": 443854241,
+          "bytes": 447976945,
           "format": "rpm",
-          "sha256": "d0cd4035e3f0a5d6676ec090533bd7934755a7193432f9725fb71f3594b7b3ff",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_aarch64.rpm"
+          "sha256": "de1b5add6f8de1e62845dafdbb4d79b6443df0812711ab85467cf1acafb13c1c",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_aarch64.rpm"
         },
         {
-          "bytes": 429365768,
+          "bytes": 419052040,
           "format": "AppImage",
-          "sha256": "0c9a8e905ac0ca284bbc2e9935baa1931c3ca2799a597ab5ab1fec6f8e1fadc7",
-          "signing": "Unsigned Linux package; manual installation",
-          "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
-          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_aarch64.AppImage"
+          "sha256": "a5d7a70ce423e3dac38ce292fdfebaf9bdac2aafc6dcac5f724bc5d1b2a8991d",
+          "signing": "Updater signed",
+          "sourceCommit": "4c348093eba536816efbaa293208702a9a0f69a0",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_aarch64.AppImage"
         }
-      ]
+      ],
+      "updates": {
+        "deb": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUFBNnVhalhRM3AxQVV6QlFHeDhEemtGNlFHTE05V3VLYTBwV1Evc2dKWS9xWll4dGRPSldQNjMxSW5IbHdxcEhFcmNRektzalFSR1pTSG5qUWNhdVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcxCWZpbGU6SW5nbGlzaCtfMC4zLjBfYXJtNjQuZGViCXZlcnNpb246MC4zLjAKanBRYnJHYlM4alRrdWpEeFpzT0hQU25GTzV1eEZ5TVROZ092MUc4SWlOVUVXSVlWdGUzdFU0L0FPNDlzVGJYeVRwM3VUMWNBQ0hEQWhKZ3FXcEZURHc9PQo=",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_arm64.deb"
+        },
+        "rpm": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTU1zbzNpOXY4Ui8wOU04THAvNWt4WmFYRDZxdG9Ea0oydURlYUlaTmhGUDkySzhXMjZJYUVXSUsrRG5NY05oOWg2d3hLU2tkelRTZ1g0TFQ5S1lmc3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcyCWZpbGU6SW5nbGlzaCstMC4zLjAtMS5hYXJjaDY0LnJwbQl2ZXJzaW9uOjAuMy4wCmdzaEtLZ2dVNU1tZHBtOWR3a3crczlmQTdUOUh3NUYyN29LWVd3UllQcjdDQkEybGp0Wk5yS2MzZU4xSHNoWDZmcW5vNklDMUk0aXM1SGZVS1A4akJ3PT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_aarch64.rpm"
+        },
+        "appimage": {
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQW10bWk4dUlyTUZSTUh0azdRZUllVGd6Yzg4RmFsWnBXZjFZUklhZ2RPZzZVcUMzeEVxbGJjOHdTNy9SUmgxeWo4MXZjVTZ3U0lobWFjNVNuK1JLbWw3K2hJY09oM3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjcwMzcyCWZpbGU6SW5nbGlzaCtfMC4zLjBfYWFyY2g2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4wCmwwQzVYL3V0eWxQL1V5STBOclNQRnpoWE9rYUtuWW9zYmQ5QlFZcFpMNm9NcGVRYm5PajRsNVFLUXNEUGVPYkl1VGs2Qi9aUWNzRHJ5dTFJNGJMd0JnPT0K",
+          "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.3.0/Inglish-Plus_0.3.0_aarch64.AppImage"
+        }
+      }
     },
     "android": {
       "version": "",
@@ -151,6 +201,162 @@
     "ios": {
       "version": "",
       "storeUrl": ""
+    }
+  },
+  "previous": {
+    "product": "Inglish+",
+    "notes": "Inglish+ 0.2.0 · 2026-10-13",
+    "pub_date": "2026-10-13T21:10:13.702Z",
+    "downloadsPage": "https://inglishproject.org/risowrsiz#inglish-plus",
+    "platforms": {
+      "darwin-aarch64": {
+        "version": "0.2.0",
+        "url": "",
+        "signature": "",
+        "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg",
+        "pub_date": "2026-10-13T21:10:13.702Z",
+        "notes": "Inglish+ 0.2.0 · 2026-10-13",
+        "installers": [
+          {
+            "architecture": "universal",
+            "bytes": 682196677,
+            "format": "dmg",
+            "sha256": "57f36206f72a12104c1324614831062958d362f6b37761763178145e4707891a",
+            "signing": "Developer ID signed; Apple notarized and stapled (app and DMG)",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg"
+          }
+        ]
+      },
+      "darwin-x86_64": {
+        "version": "0.2.0",
+        "url": "",
+        "signature": "",
+        "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg",
+        "installers": [
+          {
+            "architecture": "universal",
+            "bytes": 682196677,
+            "format": "dmg",
+            "sha256": "57f36206f72a12104c1324614831062958d362f6b37761763178145e4707891a",
+            "signing": "Developer ID signed; Apple notarized and stapled (app and DMG)",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_universal.dmg"
+          }
+        ],
+        "notes": "Inglish+ 0.2.0 · 2026-10-13",
+        "pub_date": "2026-10-13T21:10:13.702Z"
+      },
+      "windows-x86_64": {
+        "version": "0.2.0",
+        "url": "",
+        "signature": "",
+        "installerUrl": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.exe",
+        "installers": [
+          {
+            "bytes": 337729048,
+            "format": "exe",
+            "sha256": "c78068c62dafc8bacff845c35093966f6998de61f4c210b0e1dbb7f2f3e7144b",
+            "signing": "Authenticode unsigned; no updater signature",
+            "sourceCommit": "5225698b9f3ac9f2eefce5e5dff75153a327852b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.exe"
+          },
+          {
+            "bytes": 340771036,
+            "format": "msi",
+            "sha256": "8d37d76a48690fdac80c99fedc5d28a68f0040df3c22d34c9e5a317e50d7de50",
+            "signing": "Authenticode unsigned; no updater signature",
+            "sourceCommit": "5225698b9f3ac9f2eefce5e5dff75153a327852b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x64.msi"
+          }
+        ],
+        "pub_date": "2026-10-10T19:50:30.586Z",
+        "notes": "Inglish+ 0.2.0 · 2026-10-10"
+      },
+      "linux-x86_64": {
+        "version": "0.2.0",
+        "url": "",
+        "signature": "",
+        "installerUrl": "/risowrsiz?target=linux-x86_64#inglish-plus",
+        "installers": [
+          {
+            "bytes": 343035364,
+            "format": "deb",
+            "sha256": "c4cf791bb479e8e4687513fe8c4d309892bce1cb5ba66317f5a595f21e42bd20",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_amd64.deb"
+          },
+          {
+            "bytes": 442489341,
+            "format": "rpm",
+            "sha256": "d4f5c2cee96e6f10ae10cfba87024a73a043d3eb06d2b45ab2c138bbbbddc158",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.rpm"
+          },
+          {
+            "bytes": 429767160,
+            "format": "AppImage",
+            "sha256": "1ac4ebc6b7ee534fc29758459266c621cda05a3d58c60d07b3d915f889c9618c",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.AppImage"
+          },
+          {
+            "bytes": 344269910,
+            "format": "pkg.tar.zst",
+            "sha256": "7caeabdbe18d0fee171d300d6e10810c3f0963bbb9c01eb4f6e485d0dbd243af",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "9f42e579c4b3219f4a075970f68e239c62453e74",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_x86_64.pkg.tar.zst"
+          }
+        ],
+        "notes": "Inglish+ 0.2.0 · 2026-10-13",
+        "pub_date": "2026-10-13T21:10:13.702Z"
+      },
+      "linux-aarch64": {
+        "version": "0.2.0",
+        "url": "",
+        "signature": "",
+        "installerUrl": "/risowrsiz?target=linux-aarch64#inglish-plus",
+        "pub_date": "2026-10-13T21:10:13.702Z",
+        "notes": "Inglish+ 0.2.0 · 2026-10-13",
+        "installers": [
+          {
+            "bytes": 343843362,
+            "format": "deb",
+            "sha256": "d35c2ce6b89afc35a7bb6c103e0775664156816f7c9338fdd95b3a6172ee0b98",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_arm64.deb"
+          },
+          {
+            "bytes": 443854241,
+            "format": "rpm",
+            "sha256": "d0cd4035e3f0a5d6676ec090533bd7934755a7193432f9725fb71f3594b7b3ff",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_aarch64.rpm"
+          },
+          {
+            "bytes": 429365768,
+            "format": "AppImage",
+            "sha256": "0c9a8e905ac0ca284bbc2e9935baa1931c3ca2799a597ab5ab1fec6f8e1fadc7",
+            "signing": "Unsigned Linux package; manual installation",
+            "sourceCommit": "2af81e838191e4852ed3d7f3ae876c82aa5c417b",
+            "url": "https://github.com/Yoorz-Truely/Inglish-Releases/releases/download/v0.2.0/Inglish-Plus_0.2.0_aarch64.AppImage"
+          }
+        ]
+      },
+      "android": {
+        "version": "",
+        "storeUrl": ""
+      },
+      "ios": {
+        "version": "",
+        "storeUrl": ""
+      }
     }
   }
 }
